@@ -1,0 +1,17 @@
+ul {
+    list-style-type: none;
+}
+
+.list-item {
+    padding: 1rem;
+    font-size: 1.4rem;
+    border: 1px dotted
+}
+
+.list-item:nth-child(odd){
+    background-color: whitesmoke;
+}
+
+.d-flex{
+    display: flex !important;
+}
